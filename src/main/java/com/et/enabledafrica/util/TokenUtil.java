@@ -1,6 +1,6 @@
-package com.et.SudburryApiGateway.util;
+package com.et.enabledafrica.util;
 
-import com.et.SudburryApiGateway.entity.User;
+import com.et.enabledafrica.entity.User;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.SignatureAlgorithm;
@@ -19,7 +19,7 @@ import java.util.Date;
 public class TokenUtil {
   private static String secret;
 
-  // ✅ Proper injection into static field
+  // âœ… Proper injection into static field
   @Value("${jwt.secret}")
   public void setSecret(String secretValue) {
     TokenUtil.secret = secretValue;
@@ -31,16 +31,16 @@ public class TokenUtil {
 
   public static String generateJwtToken(User user) {
     return Jwts.builder()
-            .setSubject(user.getUsername())          // ✅ CORRECT
+            .setSubject(user.getUsername())          // âœ… CORRECT
             .claim("role", user.getRole())
             .setIssuedAt(new Date())
             .setExpiration(new Date(System.currentTimeMillis() + 8 * 60 * 60 * 1000))
-            .signWith(getSigningKey())                // ✅ CORRECT
+            .signWith(getSigningKey())                // âœ… CORRECT
             .compact();
   }
 
   public static Claims validateSignedToken(String token) {
-    return Jwts.parserBuilder()                       // ✅ CORRECT
+    return Jwts.parserBuilder()                       // âœ… CORRECT
             .setSigningKey(getSigningKey())
             .setAllowedClockSkewSeconds(60)
             .build()

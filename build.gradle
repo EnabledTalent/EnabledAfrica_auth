@@ -4,9 +4,9 @@ plugins {
 	id 'io.spring.dependency-management' version '1.1.7'
 }
 
-group = 'com.et.SudburryApiGateway'
+group = 'com.et.enabledafrica'
 version = '0.0.1-SNAPSHOT'
-description = 'API Gateway for Sudbury City Platform'
+description = 'API Gateway for Enabled Africa platform'
 
 java {
 	toolchain {

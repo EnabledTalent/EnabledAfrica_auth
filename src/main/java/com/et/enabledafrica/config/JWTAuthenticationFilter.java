@@ -1,8 +1,8 @@
 
-package com.et.SudburryApiGateway.config;
+package com.et.enabledafrica.config;
 
-import com.et.SudburryApiGateway.service.TokenRevocationService;
-import com.et.SudburryApiGateway.util.TokenUtil;
+import com.et.enabledafrica.service.TokenRevocationService;
+import com.et.enabledafrica.util.TokenUtil;
 import io.jsonwebtoken.Claims;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

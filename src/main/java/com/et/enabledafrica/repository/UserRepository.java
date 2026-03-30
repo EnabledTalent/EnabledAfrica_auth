@@ -1,7 +1,7 @@
-package com.et.SudburryApiGateway.repository;
+package com.et.enabledafrica.repository;
 
 
-import com.et.SudburryApiGateway.entity.User;
+import com.et.enabledafrica.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

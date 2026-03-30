@@ -1,4 +1,4 @@
-package com.et.SudburryApiGateway.config;
+package com.et.enabledafrica.config;
 
 
 
@@ -24,8 +24,8 @@ public class OpenApiConfig {
     public OpenAPI jobOpenAPI() {
         return new OpenAPI()
                 .info(new Info()
-                        .title("api gateway endpoints")
-                        .description("APIs for managing job openings")
+                        .title("Enabled Africa API")
+                        .description("Authentication and user APIs for the Enabled Africa platform.")
                         .version("1.0.0"));
     }
 }

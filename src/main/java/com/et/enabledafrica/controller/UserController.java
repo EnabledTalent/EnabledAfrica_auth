@@ -1,15 +1,15 @@
-package com.et.SudburryApiGateway.controller;
+package com.et.enabledafrica.controller;
 
 
-import com.et.SudburryApiGateway.entity.User;
-import com.et.SudburryApiGateway.entity.UserDTO;
-import com.et.SudburryApiGateway.entity.UserInfoResponse;
-import com.et.SudburryApiGateway.entity.LoginResponse;
-import com.et.SudburryApiGateway.entity.VerificationToken;
-import com.et.SudburryApiGateway.repository.UserRepository;
-import com.et.SudburryApiGateway.service.EmailService;
-import com.et.SudburryApiGateway.service.UserService;
-import com.et.SudburryApiGateway.util.TokenUtil;
+import com.et.enabledafrica.entity.User;
+import com.et.enabledafrica.entity.UserDTO;
+import com.et.enabledafrica.entity.UserInfoResponse;
+import com.et.enabledafrica.entity.LoginResponse;
+import com.et.enabledafrica.entity.VerificationToken;
+import com.et.enabledafrica.repository.UserRepository;
+import com.et.enabledafrica.service.EmailService;
+import com.et.enabledafrica.service.UserService;
+import com.et.enabledafrica.util.TokenUtil;
 import io.jsonwebtoken.Claims;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -25,7 +25,7 @@ import org.springframework.web.bind.annotation.*;
 @CrossOrigin(
         origins = {
                 "http://localhost:3000",
-                "https://sudbury-city-ui.vercel.app"
+                "https://enabled-africa-ui.vercel.app"
         },
         allowedHeaders = "*",
         methods = { RequestMethod.GET, RequestMethod.POST, RequestMethod.PUT, RequestMethod.DELETE, RequestMethod.OPTIONS }

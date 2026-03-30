@@ -1,4 +1,4 @@
-package com.et.SudburryApiGateway.service;
+package com.et.enabledafrica.service;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
@@ -18,7 +18,7 @@ public class EmailService {
   @Value("${app.email.brevo.from-email:}")
   private String brevoFromEmail;
 
-  @Value("${app.email.brevo.from-name:Sudbury City}")
+  @Value("${app.email.brevo.from-name:Enabled Africa}")
   private String brevoFromName;
 
   public void sendVerificationEmail(String toEmail, String name, String verificationUrl) {

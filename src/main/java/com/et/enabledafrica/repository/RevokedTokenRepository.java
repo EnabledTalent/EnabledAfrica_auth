@@ -1,6 +1,6 @@
-package com.et.SudburryApiGateway.repository;
+package com.et.enabledafrica.repository;
 
-import com.et.SudburryApiGateway.entity.RevokedToken;
+import com.et.enabledafrica.entity.RevokedToken;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

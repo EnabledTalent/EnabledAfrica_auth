@@ -1,15 +1,15 @@
-package com.et.SudburryApiGateway.service;
+package com.et.enabledafrica.service;
 
 import java.util.Date;
 import java.util.Locale;
 
-import com.et.SudburryApiGateway.entity.LoginResponse;
-import com.et.SudburryApiGateway.entity.User;
-import com.et.SudburryApiGateway.entity.UserDTO;
-import com.et.SudburryApiGateway.entity.VerificationToken;
-import com.et.SudburryApiGateway.repository.UserRepository;
-import com.et.SudburryApiGateway.repository.VerificationTokenRepository;
-import com.et.SudburryApiGateway.util.TokenUtil;
+import com.et.enabledafrica.entity.LoginResponse;
+import com.et.enabledafrica.entity.User;
+import com.et.enabledafrica.entity.UserDTO;
+import com.et.enabledafrica.entity.VerificationToken;
+import com.et.enabledafrica.repository.UserRepository;
+import com.et.enabledafrica.repository.VerificationTokenRepository;
+import com.et.enabledafrica.util.TokenUtil;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

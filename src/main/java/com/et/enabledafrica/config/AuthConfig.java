@@ -1,4 +1,4 @@
-package com.et.SudburryApiGateway.config;
+package com.et.enabledafrica.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -27,7 +27,7 @@ public class AuthConfig {
     @Order(1)
     public SecurityFilterChain publicEndpointsFilterChain(HttpSecurity http) {
         try {
-            http.cors() // 👈 IMPORTANT
+            http.cors() // ðŸ‘ˆ IMPORTANT
                     .and()
                     .csrf(csrf -> csrf.disable())
                     // API should be stateless (no JSESSIONID, no /login redirects)
@@ -91,7 +91,7 @@ public class AuthConfig {
         config.setAllowedOrigins(
                 java.util.List.of(
                         "http://localhost:3000",
-                        "https://sudbury-city-ui.vercel.app"
+                        "https://enabled-africa-ui.vercel.app"
                 )
         );
         config.setAllowedMethods(

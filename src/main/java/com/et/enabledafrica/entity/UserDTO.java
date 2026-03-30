@@ -1,4 +1,4 @@
-package com.et.SudburryApiGateway.entity;
+package com.et.enabledafrica.entity;
 
 public class UserDTO {
 

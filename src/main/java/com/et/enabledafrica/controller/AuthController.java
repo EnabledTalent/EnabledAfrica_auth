@@ -1,7 +1,7 @@
-package com.et.SudburryApiGateway.controller;
+package com.et.enabledafrica.controller;
 
-import com.et.SudburryApiGateway.service.TokenRevocationService;
-import com.et.SudburryApiGateway.util.TokenUtil;
+import com.et.enabledafrica.service.TokenRevocationService;
+import com.et.enabledafrica.util.TokenUtil;
 import io.jsonwebtoken.Claims;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

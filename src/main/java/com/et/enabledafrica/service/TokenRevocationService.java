@@ -1,7 +1,7 @@
-package com.et.SudburryApiGateway.service;
+package com.et.enabledafrica.service;
 
-import com.et.SudburryApiGateway.entity.RevokedToken;
-import com.et.SudburryApiGateway.repository.RevokedTokenRepository;
+import com.et.enabledafrica.entity.RevokedToken;
+import com.et.enabledafrica.repository.RevokedTokenRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
